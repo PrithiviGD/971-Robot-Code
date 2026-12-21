@@ -5,7 +5,7 @@
   "private": true,
   "devDependencies": {
     "@angular/animations": "v16-lts",
-    "@angular/common": "v16-lts",
+    "@angular/common": "v20-lts",
     "@angular/compiler": "v16-lts",
     "@angular/compiler-cli": "v16-lts",
     "@angular/core": "v16-lts",
