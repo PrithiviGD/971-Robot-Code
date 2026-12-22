@@ -37,7 +37,7 @@ flax
 clu
 
 # Pin this so we can actually depend on it.  Used by tensorflow/jax.
-setuptools==74.0.0
+setuptools==84.1.0
 
 tensorflow
 tensorflow_datasets
